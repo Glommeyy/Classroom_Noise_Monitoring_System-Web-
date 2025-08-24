@@ -1,0 +1,123 @@
+html, body {
+    height: 100%; /* Ensures the height of the page covers the entire screen */
+    margin: 0; /* Removes default margin */
+    }
+
+    body {
+    background-image: url('/img/3d-background-with-white-cubes.jpg');
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    }
+            .navs{
+        margin: 30px 300px 0px 300px;
+        border: 1px solid black;
+    }
+    .button-89 {
+    --b: 3px;
+    --s: .45em;
+    --color: #000000;
+    font-weight: bold;
+    
+    padding: calc(.5em + var(--s)) calc(.9em + var(--s));
+    color: var(--color);
+    --_p: var(--s);
+    background:
+        conic-gradient(from 90deg at var(--b) var(--b),#0000 90deg,var(--color) 0)
+        var(--_p) var(--_p)/calc(100% - var(--b) - 2*var(--_p)) calc(100% - var(--b) - 2*var(--_p));
+    transition: .3s linear, color 0s, background-color 0s;
+    outline: var(--b) solid #0000;
+    outline-offset: .6em;
+    font-size: 16px;
+
+    border: 0;
+
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    }
+
+    .button-89:hover,
+    .button-89:focus-visible{
+    --_p: 0px;
+    outline-color: var(--color);
+    outline-offset: .05em;
+    }
+
+    .button-89:active {
+    background: var(--color);
+    color: #fff;
+    }
+    a {
+    color: #000000;
+    position: relative;
+    text-decoration: none;
+    font-weight: bold;
+    }
+
+    a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    border-radius: 4px;
+    background-color: #18272F;
+    bottom: 0;
+    left: 0;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform .3s ease-in-out;
+    text-decoration: none;
+    }
+
+    a:hover::before {
+    transform-origin: left;
+    transform: scaleX(1);
+    text-decoration: none;
+    }
+    .log {
+        margin-top: 15px;
+        margin-left: 40px;
+    }
+    .logo{
+        height: 70px;
+        margin-left: 30px;
+    }
+    .log_name{
+        font-size: 20px;
+        font-weight: bold;
+        margin-left: 10px;
+    }
+    .contenter{
+        display: flex;
+        padding-top: 100px;
+    }
+    .left{
+        padding-left: 230px;
+        padding-right: 50px;
+    }
+    .left h1{
+        padding-top: 60px;
+        font-size: 60px;
+        font-family: "Roboto", serif;
+        font-optical-sizing: auto;
+        font-weight: bold;
+        font-style: normal;
+    }
+    .left p{
+        padding-top:  40px;
+        padding-right: 260px;
+        font-size: 15px;
+        font-family: "Montserrat", serif;
+        font-optical-sizing: auto;
+        padding-bottom: 30px;
+    }
+    .right{
+        margin-right: 130px;
+    }
+    .dev_pic{
+        height: 500px;
+    }
+    #but{
+        padding: 20px 50px 20px 50px;
+    }

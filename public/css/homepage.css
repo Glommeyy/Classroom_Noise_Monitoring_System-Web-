@@ -1,0 +1,42 @@
+html, body {
+    height: 100vh; /* Ensures the height of the page covers the entire screen */
+    width: 100vw;
+    margin: 0; /* Removes default margin */
+    }
+
+    body {
+    background-image: url('/img/3d-background-with-white-cubes.jpg');
+    background-size: cover; /* Ensures the image covers the entire background */
+    background-position: center; /* Centers the image */
+    background-repeat: no-repeat; /* Prevents the image from repeating */
+    }
+
+    .logo{
+        height: 120px;
+        align-self: center;
+    }
+
+    .logname{
+        font-size: 15px;
+        font-family: "Roboto", serif;
+        font-optical-sizing: auto;
+        font-weight: bold;
+        font-style: normal;
+    }
+    .container{
+        width: 83%;
+        height: 500px;
+    }
+    h2{
+        font-family: "Roboto", serif;
+        font-optical-sizing: auto;
+        font-weight: bold;
+        font-style: normal;
+    }
+    .logbut{
+        background-color: transparent;
+        color: white;
+        border: none;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
